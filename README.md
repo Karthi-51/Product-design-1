@@ -33,7 +33,8 @@ Check the overall height of 238 mm and other specified dimensions.
 Apply the necessary finishing operations and save the completed 3D model.
 
 output
-<img width="1196" height="675" alt="image" src="https://github.com/user-attachments/assets/2a9f3338-970d-43d4-9d54-bacda4f6b956" />
+<img width="1669" height="942" alt="image" src="https://github.com/user-attachments/assets/8de725f3-93c9-483c-b788-036974b3f3fd" />
+
 
 
 Result 
